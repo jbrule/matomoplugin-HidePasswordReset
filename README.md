@@ -8,6 +8,9 @@ This plugin was created to prevent user confusion when using a central identity 
 new in Version 5.0:
 if the replacement login message contains "https://", the URL is automatically converted to a link
 
+new in Version 6.0:
+compatible with Matomo 6 (for Matomo 5 use release 5.4.0, for Matomo 4 use release 4.3.3)
+
 
 ## License
 GPL v3 / fair use
